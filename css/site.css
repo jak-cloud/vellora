@@ -32,7 +32,7 @@ img{display:block;max-width:100%}
 .btn .arw{transition:transform .35s var(--ease)}
 .btn:hover .arw{transform:translateX(5px)}
 .btn-primary{background:var(--accent);color:#0a0b0d}
-.btn-primary:hover{background:#d8b773}
+.btn-primary:hover{background:#d84cf0}
 .btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
 .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
 
@@ -137,7 +137,7 @@ footer.site .logo{height:48px}
 /* sectors grid */
 .sectors{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .sectors .sec{border:1px solid var(--line2);padding:clamp(22px,2.4vw,32px);transition:.4s var(--ease);background:var(--bg)}
-.sectors .sec:hover{border-color:rgba(198,161,91,.4);background:var(--card)}
+.sectors .sec:hover{border-color:rgba(194,31,218,.45);background:var(--card)}
 .sectors .sec .k{font-family:var(--mono);font-size:12px;color:var(--accent)}
 .sectors .sec h3{margin:14px 0 8px;font-size:18px}
 .sectors .sec p{font-size:14px;color:var(--mut)}
@@ -175,7 +175,7 @@ form.enq label{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-
 form.enq input,form.enq select,form.enq textarea{background:var(--card);border:1px solid var(--line);color:var(--ink);padding:14px 16px;font-family:var(--sans);font-size:15px;border-radius:2px;transition:.3s}
 form.enq input:focus,form.enq select:focus,form.enq textarea:focus{border-color:var(--accent);outline:none}
 form.enq textarea{resize:vertical;min-height:130px}
-.form-ok{display:none;padding:18px 20px;border:1px solid rgba(198,161,91,.4);background:var(--accent-soft);color:var(--ink);font-size:15px}
+.form-ok{display:none;padding:18px 20px;border:1px solid rgba(194,31,218,.45);background:var(--accent-soft);color:var(--ink);font-size:15px}
 .form-ok.show{display:block}
 
 /* footer */
@@ -223,3 +223,26 @@ footer.site .blurb{color:var(--mut);font-size:14.5px;max-width:34ch}
   .reveal{opacity:1;transform:none;transition:none}
   html{scroll-behavior:auto}
 }
+
+/* footer legal links */
+.fbar .flinks{display:flex;gap:22px}
+.fbar .flinks a{color:var(--faint);transition:color .3s var(--ease)}
+.fbar .flinks a:hover{color:var(--ink)}
+
+/* contact form privacy note */
+.formnote{margin-top:16px;font-size:13px;color:var(--faint);line-height:1.6}
+.formnote a{color:var(--accent)}
+
+/* legal / long-form pages */
+.legal{padding:clamp(46px,6vw,84px) 0 clamp(64px,8vw,120px)}
+.legal .doc{max-width:760px}
+.legal .upd{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin:0 0 10px}
+.legal .intro{color:var(--mut);font-size:17px;line-height:1.7;margin:0 0 8px}
+.legal h2{font-size:clamp(19px,2.1vw,25px);font-weight:600;letter-spacing:-.01em;color:var(--ink);margin:44px 0 14px}
+.legal p{color:var(--mut);margin:0 0 15px;line-height:1.75}
+.legal ul{list-style:none;margin:0 0 15px;display:grid;gap:11px}
+.legal li{position:relative;padding-left:24px;color:var(--mut);line-height:1.65}
+.legal li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border:1px solid var(--accent);transform:rotate(45deg)}
+.legal strong,.legal b{color:var(--ink);font-weight:600}
+.legal a{color:var(--accent)}
+.legal .note{margin-top:46px;padding:20px 24px;border:1px solid var(--line2);background:var(--bg2);color:var(--faint);font-size:14px;line-height:1.65}
