@@ -86,13 +86,20 @@ footer.site .logo{height:48px}
 .phero .h1{max-width:20ch;margin:18px 0 20px}
 .phero .lead{max-width:60ch}
 
-/* marquee */
-.marquee{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:20px 0;overflow:hidden;white-space:nowrap;background:var(--bg2)}
-.marquee .track{display:inline-flex;gap:46px;animation:scrollx 34s linear infinite}
-.marquee:hover .track{animation-play-state:paused}
-.marquee span{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-.marquee span i{color:var(--accent);font-style:normal;margin-right:46px}
-@keyframes scrollx{to{transform:translateX(-50%)}}
+/* capabilities / approach icon row */
+.caps{text-align:center;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);background:var(--bg2)}
+.caps .capttl{margin:0}
+.caps .capsub{color:var(--mut);max-width:620px;margin:16px auto 0;font-size:16px;line-height:1.6}
+.capgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:34px;margin-top:52px}
+.cap{display:flex;flex-direction:column;align-items:center;gap:18px}
+.cap svg{width:46px;height:46px;fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.cap svg .ac{stroke:var(--accent)}
+.cap span{font-family:var(--sans);font-weight:700;font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink)}
+.capmore{display:inline-flex;align-items:center;gap:8px;margin-top:48px;font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none}
+.capmore:hover .arw{transform:translateX(4px)}
+.capmore .arw{transition:transform .25s var(--ease)}
+@media(max-width:860px){.capgrid{grid-template-columns:repeat(3,1fr);gap:40px 20px}}
+@media(max-width:520px){.capgrid{grid-template-columns:repeat(2,1fr);gap:36px 16px}}
 
 /* two-column intro */
 .cols2{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
