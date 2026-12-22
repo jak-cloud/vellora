@@ -3,7 +3,7 @@
   --bg:#0a0b0d; --bg2:#0f1116; --card:#14171d; --card2:#191d24;
   --ink:#eef1f4; --mut:#99a0ab; --faint:#6a7079;
   --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.055);
-  --accent:#c6a15b; --accent-soft:rgba(198,161,91,.14);
+  --accent:#c21fda; --accent-soft:rgba(194,31,218,.14);
   --sans:"Inter",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --wrap:1200px; --ease:cubic-bezier(.22,.61,.36,1);
@@ -45,6 +45,9 @@ header.site.scrolled .nav{height:64px}
 .brand{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.02em;font-size:15px}
 .brand .mark{width:26px;height:26px;border:1px solid var(--accent);display:grid;place-items:center;color:var(--accent);font-family:var(--mono);font-size:13px;font-weight:600}
 .brand small{color:var(--faint);font-weight:500;letter-spacing:.22em;font-size:10px;font-family:var(--mono);text-transform:uppercase}
+.brand .logo{height:34px;width:auto;display:block}
+header.site.scrolled .brand .logo{height:30px}
+footer.site .logo{height:48px}
 .menu{display:flex;align-items:center;gap:34px}
 .menu a.nl{font-size:14px;color:var(--mut);position:relative;transition:.3s}
 .menu a.nl::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--accent);transition:width .3s var(--ease)}
